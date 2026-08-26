@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Missing Person Report / बेपत्ता व्यक्ति विवरण | Nepal Rescue</title>
+  <meta name="theme-color" content="#ffffff" />
+  <style>
+    :root{
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --text:#18212f;
+      --muted:#6d7787;
+      --border:#dfe5ec;
+      --accent:#174ea6;
+      --accent-soft:#eaf1ff;
+      --danger:#b42318;
+      --success:#067647;
+      --shadow:0 14px 40px rgba(22,34,51,.08);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:linear-gradient(180deg,#eef3fb 0,#f8fafc 240px,var(--bg) 100%);
+      color:var(--text);
+    }
+    .wrap{max-width:760px;margin:0 auto;padding:22px 16px 48px}
+    .brand{
+      display:flex;align-items:center;gap:12px;margin-bottom:16px;
+    }
+    .brand-mark{
+      width:46px;height:46px;border-radius:14px;
+      background:var(--accent);color:#fff;display:grid;place-items:center;
+      font-weight:800;font-size:18px;letter-spacing:.5px;
+      box-shadow:0 8px 18px rgba(23,78,166,.20);
+    }
+    .brand h1{font-size:18px;margin:0}
+    .brand p{font-size:13px;margin:3px 0 0;color:var(--muted)}
+    .hero{
+      background:var(--card);border:1px solid rgba(223,229,236,.9);
+      border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin-bottom:18px;
+    }
+    .hero h2{margin:0 0 8px;font-size:28px;line-height:1.2}
+    .hero p{margin:0;color:var(--muted);line-height:1.55}
+    .notice{
+      margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--accent-soft);
+      font-size:13px;line-height:1.5;color:#24466f;
+    }
+    form{
+      background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+      padding:22px;box-shadow:var(--shadow);
+    }
+    .section-title{font-size:16px;font-weight:800;margin:0 0 16px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    label{font-size:13px;font-weight:700}
+    .req{color:var(--danger)}
+    input,select,textarea{
+      width:100%;border:1px solid var(--border);border-radius:12px;background:#fff;
+      padding:13px 14px;font:inherit;color:var(--text);outline:none;
+      transition:border .18s,box-shadow .18s;
+    }
+    input:focus,select:focus,textarea:focus{
+      border-color:#7da4df;box-shadow:0 0 0 4px rgba(23,78,166,.08)
+    }
+    textarea{min-height:96px;resize:vertical}
+    .photo-box{
+      border:1.5px dashed #b8c4d3;border-radius:14px;background:#fafcff;
+      padding:16px;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;
+    }
+    .photo-preview{
+      width:110px;height:110px;border-radius:14px;background:#eef2f7;
+      display:grid;place-items:center;overflow:hidden;color:#8390a0;font-size:12px;text-align:center;
+    }
+    .photo-preview img{width:100%;height:100%;object-fit:cover}
+    .photo-copy strong{display:block;margin-bottom:4px}
+    .photo-copy small{color:var(--muted);line-height:1.4;display:block;margin-bottom:10px}
+    input[type=file]{padding:10px;background:#fff}
+    .actions{display:flex;gap:12px;margin-top:20px}
+    button{
+      border:0;border-radius:12px;padding:13px 18px;font:inherit;font-weight:800;cursor:pointer;
+    }
+    .primary{background:var(--accent);color:#fff;flex:1}
+    .secondary{background:#eef2f6;color:#334155}
+    .primary:hover{filter:brightness(.96)}
+    .status{display:none;margin-top:16px;padding:13px 14px;border-radius:12px;font-size:14px}
+    .status.ok{display:block;background:#ecfdf3;color:var(--success);border:1px solid #abefc6}
+    .footer{font-size:12px;color:var(--muted);text-align:center;margin-top:18px;line-height:1.5}
+    .summary{
+      display:none;margin-top:18px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);
+      padding:20px;box-shadow:var(--shadow);
+    }
+    .summary.show{display:block}
+    .case-id{
+      display:inline-flex;padding:7px 10px;border-radius:999px;background:#eef4ff;
+      color:var(--accent);font-size:12px;font-weight:800;margin-bottom:12px;
+    }
+    .summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+    .summary-item{padding:10px 0;border-bottom:1px solid #edf0f4}
+    .summary-item b{font-size:12px;color:var(--muted);display:block;margin-bottom:4px}
+    .summary-photo{margin-top:14px}
+    .summary-photo img{max-width:180px;border-radius:14px;border:1px solid var(--border)}
+    @media (max-width:640px){
+      .hero{padding:20px}
+      .hero h2{font-size:24px}
+      form{padding:18px}
+      .grid{grid-template-columns:1fr}
+      .field.full{grid-column:auto}
+      .photo-box{grid-template-columns:1fr}
+      .photo-preview{width:100%;height:220px}
+      .actions{flex-direction:column}
+      .summary-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <div class="brand-mark">HX</div>
+      <div>
+        <h1>Nepal Rescue / नेपाल रेस्क्यु</h1>
+        <p>Missing Person Information Form / बेपत्ता व्यक्ति विवरण फाराम</p>
+      </div>
+    </div>
+
+    <section class="hero">
+      <h2>Report a Missing Person / बेपत्ता व्यक्तिको विवरण दिनुहोस्</h2>
+      <p>Please provide the most accurate and recent information available. Clear details and a recent photograph can help rescue and identification teams work faster.<br><strong>कृपया सकेसम्म सही र पछिल्लो जानकारी दिनुहोस्। स्पष्ट विवरण र हालसालैको फोटोले खोजी, उद्धार तथा पहिचान कार्यलाई छिटो बनाउन मद्दत गर्छ।</strong></p>
+      <div class="notice">
+        Use this form only for verified family or authorized reports. Sensitive information and photographs should be shared only with authorized rescue, police, hospital, or disaster-response personnel.<br><strong>यो फाराम परिवारका सदस्य वा अधिकृत व्यक्तिले प्रमाणित विवरण दिनका लागि मात्र प्रयोग गर्नुहोस्। संवेदनशील जानकारी र फोटो अधिकृत उद्धार टोली, प्रहरी, अस्पताल वा विपद् व्यवस्थापन निकायसँग मात्र साझा गर्नुहोस्।</strong>
+      </div>
+    </section>
+
+    <form id="missingForm">
+      <p class="section-title">Missing Person Details / बेपत्ता व्यक्तिको विवरण</p>
+
+      <div class="grid">
+        <div class="field full">
+          <label for="name">Full Name / पूरा नाम <span class="req">*</span></label>
+          <input id="name" name="name" type="text" placeholder="Enter full name / पूरा नाम लेख्नुहोस्" required />
+        </div>
+
+        <div class="field">
+          <label for="age">Age / उमेर <span class="req">*</span></label>
+          <input id="age" name="age" type="number" min="0" max="120" placeholder="e.g. 34" required />
+        </div>
+
+        <div class="field">
+          <label for="gender">Gender / लिङ्ग <span class="req">*</span></label>
+          <select id="gender" name="gender" required>
+            <option value="">Select gender / लिङ्ग छान्नुहोस्</option>
+            <option value="Male">Male / पुरुष</option>
+            <option value="Female">Female / महिला</option>
+            <option value="Other / Not specified">Other / Not specified / अन्य / उल्लेख नभएको</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="from">From / Address / ठेगाना <span class="req">*</span></label>
+          <input id="from" name="from" type="text" placeholder="Village, municipality, district / गाउँ, पालिका, जिल्ला" required />
+        </div>
+
+        <div class="field full">
+          <label for="purpose">Purpose of Going / जाने उद्देश्य</label>
+          <textarea id="purpose" name="purpose" placeholder="Where were they going and for what purpose? / कहाँ र कुन उद्देश्यले जानुभएको थियो?"></textarea>
+        </div>
+
+        <div class="field full">
+          <label for="vehicle">Vehicle Number / सवारी साधन नम्बर</label>
+          <input id="vehicle" name="vehicle" type="text" placeholder="e.g. BA 2 CHA 1234 / No vehicle / सवारी साधन नभए उल्लेख गर्नुहोस्" />
+        </div>
+
+        <div class="field full">
+          <label for="lastContacted">Last Contacted / अन्तिम सम्पर्क भएको समय <span class="req">*</span></label>
+          <input id="lastContacted" name="lastContacted" type="datetime-local" required />
+        </div>
+
+        <div class="field full">
+          <label>Recent Photo / हालसालैको फोटो <span class="req">*</span></label>
+          <div class="photo-box">
+            <div class="photo-preview" id="photoPreview">Photo preview / फोटो पूर्वावलोकन</div>
+            <div class="photo-copy">
+              <strong>Upload a clear recent photo / स्पष्ट हालसालैको फोटो अपलोड गर्नुहोस्</strong>
+              <small>Prefer a front-facing photo where the person's face is clearly visible.<br>अनुहार स्पष्ट देखिने अगाडिबाट खिचिएको फोटो प्रयोग गर्नु उत्तम हुन्छ।</small>
+              <input id="photo" name="photo" type="file" accept="image/*" required />
+            </div>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="contactName">Family / Contact Person Name / परिवार वा सम्पर्क व्यक्तिको नाम <span class="req">*</span></label>
+          <input id="contactName" name="contactName" type="text" placeholder="Enter family or contact person's name / नाम लेख्नुहोस्" required />
+        </div>
+
+        <div class="field full">
+          <label for="contactPhone">Contact Person Phone Number / सम्पर्क व्यक्तिको फोन नम्बर <span class="req">*</span></label>
+          <input id="contactPhone" name="contactPhone" type="tel" inputmode="tel" placeholder="e.g. 98XXXXXXXX / फोन नम्बर लेख्नुहोस्" pattern="[0-9+\-\s]{7,20}" required />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="secondary" id="resetBtn">Clear Form / फाराम खाली गर्नुहोस्</button>
+        <button type="submit" class="primary">Submit Report / विवरण पेश गर्नुहोस्</button>
+      </div>
+
+      <div class="status" id="statusBox"></div>
+    </form>
+
+    <section class="summary" id="summary">
+      <div class="case-id" id="caseId"></div>
+      <h3 style="margin:0 0 10px">Report Summary / विवरण सारांश</h3>
+      <div class="summary-grid" id="summaryGrid"></div>
+      <div class="summary-photo" id="summaryPhoto"></div>
+    </section>
+
+    <div class="footer">
+      Prototype interface for Nepal Rescue. This version stores submissions only in the current browser and does not transmit data to a server.<br>हेक्सा रेस्क्युको प्रारम्भिक नमुना प्रणाली। यो संस्करणले विवरण यही ब्राउजरमा मात्र सुरक्षित गर्छ र सर्भरमा पठाउँदैन।
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById('missingForm');
+    const photoInput = document.getElementById('photo');
+    const photoPreview = document.getElementById('photoPreview');
+    const statusBox = document.getElementById('statusBox');
+    const summary = document.getElementById('summary');
+    const summaryGrid = document.getElementById('summaryGrid');
+    const summaryPhoto = document.getElementById('summaryPhoto');
+    const caseId = document.getElementById('caseId');
+    const resetBtn = document.getElementById('resetBtn');
+
+    let photoData = '';
+
+    photoInput.addEventListener('change', () => {
+      const file = photoInput.files && photoInput.files[0];
+      if (!file) {
+        photoData = '';
+        photoPreview.textContent = 'Photo preview / फोटो पूर्वावलोकन';
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = e => {
+        photoData = e.target.result;
+        photoPreview.innerHTML = `<img src="${photoData}" alt="Recent photo preview">`;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    function makeCaseId() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const stamp = String(now.getTime()).slice(-7);
+      return `HX-MP-${y}-${stamp}`;
+    }
+
+    function safe(value) {
+      const div = document.createElement('div');
+      div.textContent = value || '—';
+      return div.innerHTML;
+    }
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const data = {
+        caseId: makeCaseId(),
+        name: document.getElementById('name').value.trim(),
+        age: document.getElementById('age').value,
+        gender: document.getElementById('gender').value,
+        from: document.getElementById('from').value.trim(),
+        purpose: document.getElementById('purpose').value.trim(),
+        vehicle: document.getElementById('vehicle').value.trim(),
+        lastContacted: document.getElementById('lastContacted').value,
+        contactName: document.getElementById('contactName').value.trim(),
+        contactPhone: document.getElementById('contactPhone').value.trim(),
+        photo: photoData,
+        createdAt: new Date().toISOString()
+      };
+
+      const existing = JSON.parse(localStorage.getItem('hexaMissingReports') || '[]');
+      existing.unshift(data);
+
+      try {
+        localStorage.setItem('hexaMissingReports', JSON.stringify(existing));
+      } catch (err) {
+        console.warn('Local storage full; report summary will still be shown.');
+      }
+
+      statusBox.className = 'status ok';
+      statusBox.textContent = `Report submitted successfully / विवरण सफलतापूर्वक पेश भयो। Case ID / केस आईडी: ${data.caseId}`;
+
+      caseId.textContent = data.caseId;
+      summaryGrid.innerHTML = `
+        <div class="summary-item"><b>Name / नाम</b>${safe(data.name)}</div>
+        <div class="summary-item"><b>Age / उमेर</b>${safe(data.age)}</div>
+        <div class="summary-item"><b>Gender / लिङ्ग</b>${safe(data.gender)}</div>
+        <div class="summary-item"><b>From / Address / ठेगाना</b>${safe(data.from)}</div>
+        <div class="summary-item"><b>Purpose of Going / जाने उद्देश्य</b>${safe(data.purpose)}</div>
+        <div class="summary-item"><b>Vehicle No. / सवारी नम्बर</b>${safe(data.vehicle)}</div>
+        <div class="summary-item"><b>Last Contacted / अन्तिम सम्पर्क</b>${safe(data.lastContacted.replace('T',' '))}</div>
+        <div class="summary-item"><b>Family / Contact Person / परिवार वा सम्पर्क व्यक्ति</b>${safe(data.contactName)}</div>
+        <div class="summary-item"><b>Contact Phone / सम्पर्क फोन नम्बर</b>${safe(data.contactPhone)}</div>
+      `;
+
+      summaryPhoto.innerHTML = data.photo
+        ? `<img src="${data.photo}" alt="Recent missing person photo">`
+        : '';
+
+      summary.classList.add('show');
+      summary.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+
+    resetBtn.addEventListener('click', () => {
+      form.reset();
+      photoData = '';
+      photoPreview.textContent = 'Photo preview / फोटो पूर्वावलोकन';
+      statusBox.className = 'status';
+      statusBox.textContent = '';
+      summary.classList.remove('show');
+      summaryGrid.innerHTML = '';
+      summaryPhoto.innerHTML = '';
+      caseId.textContent = '';
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  </script>
+</body>
+</html>

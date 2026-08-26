@@ -1,0 +1,464 @@
+[
+  {
+    "id": 1,
+    "province_id": 1,
+    "name_en": "Taplejung",
+    "name_np": "ताप्लेजुङ"
+  },
+  {
+    "id": 2,
+    "province_id": 1,
+    "name_en": "Pachthar",
+    "name_np": "पाँचथर"
+  },
+  {
+    "id": 3,
+    "province_id": 1,
+    "name_en": "Ilam",
+    "name_np": "ईलाम"
+  },
+  {
+    "id": 4,
+    "province_id": 1,
+    "name_en": "Jhapa",
+    "name_np": "झापा"
+  },
+  {
+    "id": 5,
+    "province_id": 1,
+    "name_en": "Sankhuwasabha",
+    "name_np": "संखुवासभा"
+  },
+  {
+    "id": 6,
+    "province_id": 1,
+    "name_en": "Terhathum",
+    "name_np": "तेह्रथुम"
+  },
+  {
+    "id": 7,
+    "province_id": 1,
+    "name_en": "Bhojpur",
+    "name_np": "भोजपुर"
+  },
+  {
+    "id": 8,
+    "province_id": 1,
+    "name_en": "Dhankuta",
+    "name_np": "धनकुटा"
+  },
+  {
+    "id": 9,
+    "province_id": 1,
+    "name_en": "Morang",
+    "name_np": "मोरङ"
+  },
+  {
+    "id": 10,
+    "province_id": 1,
+    "name_en": "Sunsari",
+    "name_np": "सुनसरी"
+  },
+  {
+    "id": 11,
+    "province_id": 1,
+    "name_en": "Solukhumbu",
+    "name_np": "सोलुखुम्बु"
+  },
+  {
+    "id": 12,
+    "province_id": 1,
+    "name_en": "Khotang",
+    "name_np": "खोटाङ"
+  },
+  {
+    "id": 13,
+    "province_id": 1,
+    "name_en": "Okhaldhunga",
+    "name_np": "ओखलढुङ्गा"
+  },
+  {
+    "id": 14,
+    "province_id": 1,
+    "name_en": "Udayapur",
+    "name_np": "उदयपुर"
+  },
+  {
+    "id": 15,
+    "province_id": 2,
+    "name_en": "Saptari",
+    "name_np": "सप्तरी"
+  },
+  {
+    "id": 16,
+    "province_id": 2,
+    "name_en": "Siraha",
+    "name_np": "सिराहा"
+  },
+  {
+    "id": 17,
+    "province_id": 2,
+    "name_en": "Dhanusha",
+    "name_np": "धनुषा"
+  },
+  {
+    "id": 18,
+    "province_id": 2,
+    "name_en": "Mahottari",
+    "name_np": "महोत्तरी"
+  },
+  {
+    "id": 19,
+    "province_id": 2,
+    "name_en": "Sarlahi",
+    "name_np": "सर्लाही"
+  },
+  {
+    "id": 20,
+    "province_id": 2,
+    "name_en": "Rautahat",
+    "name_np": "रौतहट"
+  },
+  {
+    "id": 21,
+    "province_id": 2,
+    "name_en": "Bara",
+    "name_np": "बारा"
+  },
+  {
+    "id": 22,
+    "province_id": 2,
+    "name_en": "Parsa",
+    "name_np": "पर्सा"
+  },
+  {
+    "id": 23,
+    "province_id": 3,
+    "name_en": "Dolakha",
+    "name_np": "दोलखा"
+  },
+  {
+    "id": 24,
+    "province_id": 3,
+    "name_en": "Ramechhap",
+    "name_np": "रामेछाप"
+  },
+  {
+    "id": 25,
+    "province_id": 3,
+    "name_en": "Sindhuli",
+    "name_np": "सिन्धुली"
+  },
+  {
+    "id": 26,
+    "province_id": 3,
+    "name_en": "Rasuwa",
+    "name_np": "रसुवा"
+  },
+  {
+    "id": 27,
+    "province_id": 3,
+    "name_en": "Dhading",
+    "name_np": "धादीङ्ग"
+  },
+  {
+    "id": 28,
+    "province_id": 3,
+    "name_en": "Nuwakot",
+    "name_np": "नुवाकोट"
+  },
+  {
+    "id": 29,
+    "province_id": 3,
+    "name_en": "Kathmandu",
+    "name_np": "काठमाण्डौ"
+  },
+  {
+    "id": 30,
+    "province_id": 3,
+    "name_en": "Bhaktapur",
+    "name_np": "भक्तपुर"
+  },
+  {
+    "id": 31,
+    "province_id": 3,
+    "name_en": "Lalitpur",
+    "name_np": "ललीतपुर"
+  },
+  {
+    "id": 32,
+    "province_id": 3,
+    "name_en": "Kavrepalanchok",
+    "name_np": "काभ्रेपलान्चोक"
+  },
+  {
+    "id": 33,
+    "province_id": 3,
+    "name_en": "Sindhupalchok",
+    "name_np": "सिन्धुपाल्चोक"
+  },
+  {
+    "id": 34,
+    "province_id": 3,
+    "name_en": "Makwanpur",
+    "name_np": "मकवानपुर"
+  },
+  {
+    "id": 35,
+    "province_id": 3,
+    "name_en": "Chitwan",
+    "name_np": "चितवन"
+  },
+  {
+    "id": 36,
+    "province_id": 4,
+    "name_en": "Gorkha",
+    "name_np": "गोरखा"
+  },
+  {
+    "id": 37,
+    "province_id": 4,
+    "name_en": "Manang",
+    "name_np": "मनाङ्ग"
+  },
+  {
+    "id": 38,
+    "province_id": 4,
+    "name_en": "Lamjung",
+    "name_np": "लम्जुङ्ग"
+  },
+  {
+    "id": 39,
+    "province_id": 4,
+    "name_en": "Kaski",
+    "name_np": "कास्की"
+  },
+  {
+    "id": 40,
+    "province_id": 4,
+    "name_en": "Tanahu",
+    "name_np": "तनहुँ"
+  },
+  {
+    "id": 41,
+    "province_id": 4,
+    "name_en": "Syangja",
+    "name_np": "स्याङ्जा"
+  },
+  {
+    "id": 42,
+    "province_id": 4,
+    "name_en": "Nawalparasi East",
+    "name_np": "नवलपरासी (बर्दघाट सुस्ता पूर्व)"
+  },
+  {
+    "id": 43,
+    "province_id": 4,
+    "name_en": "Mustang",
+    "name_np": "मुस्ताङ्ग"
+  },
+  {
+    "id": 44,
+    "province_id": 4,
+    "name_en": "Myagdi",
+    "name_np": "म्याग्दी"
+  },
+  {
+    "id": 45,
+    "province_id": 4,
+    "name_en": "Baglung",
+    "name_np": "बाग्लुङ"
+  },
+  {
+    "id": 46,
+    "province_id": 4,
+    "name_en": "Parbat",
+    "name_np": "पर्वत"
+  },
+  {
+    "id": 47,
+    "province_id": 5,
+    "name_en": "Gulmi",
+    "name_np": "गुल्मी"
+  },
+  {
+    "id": 48,
+    "province_id": 5,
+    "name_en": "Palpa",
+    "name_np": "पाल्पा"
+  },
+  {
+    "id": 49,
+    "province_id": 5,
+    "name_en": "Arghakhanchi",
+    "name_np": "अर्घाखाँची"
+  },
+  {
+    "id": 50,
+    "province_id": 5,
+    "name_en": "Rupandehi",
+    "name_np": "रुपन्देही"
+  },
+  {
+    "id": 51,
+    "province_id": 5,
+    "name_en": "Kapilbastu",
+    "name_np": "कपिलवस्तु"
+  },
+  {
+    "id": 52,
+    "province_id": 5,
+    "name_en": "Rukum East",
+    "name_np": "रुकुम पूर्व"
+  },
+  {
+    "id": 53,
+    "province_id": 5,
+    "name_en": "Rolpa",
+    "name_np": "रोल्पा"
+  },
+  {
+    "id": 54,
+    "province_id": 5,
+    "name_en": "Pyuthan",
+    "name_np": "प्युठान"
+  },
+  {
+    "id": 55,
+    "province_id": 5,
+    "name_en": "Dang",
+    "name_np": "दाङ"
+  },
+  {
+    "id": 56,
+    "province_id": 5,
+    "name_en": "Banke",
+    "name_np": "बाँके"
+  },
+  {
+    "id": 57,
+    "province_id": 5,
+    "name_en": "Bardiya",
+    "name_np": "बर्दिया"
+  },
+  {
+    "id": 58,
+    "province_id": 5,
+    "name_en": "Nawalparasi West",
+    "name_np": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)"
+  },
+  {
+    "id": 59,
+    "province_id": 6,
+    "name_en": "Salyan",
+    "name_np": "सल्यान"
+  },
+  {
+    "id": 60,
+    "province_id": 6,
+    "name_en": "Dolpa",
+    "name_np": "डोल्पा"
+  },
+  {
+    "id": 61,
+    "province_id": 6,
+    "name_en": "Mugu",
+    "name_np": "मुगु"
+  },
+  {
+    "id": 62,
+    "province_id": 6,
+    "name_en": "Jumla",
+    "name_np": "जुम्ला"
+  },
+  {
+    "id": 63,
+    "province_id": 6,
+    "name_en": "Kalikot",
+    "name_np": "कालिकोट"
+  },
+  {
+    "id": 64,
+    "province_id": 6,
+    "name_en": "Humla",
+    "name_np": "हुम्ला"
+  },
+  {
+    "id": 65,
+    "province_id": 6,
+    "name_en": "Jajarkot",
+    "name_np": "जाजरकोट"
+  },
+  {
+    "id": 66,
+    "province_id": 6,
+    "name_en": "Dailekh",
+    "name_np": "दैलेख"
+  },
+  {
+    "id": 67,
+    "province_id": 6,
+    "name_en": "Surkhet",
+    "name_np": "सुर्खेत"
+  },
+  {
+    "id": 68,
+    "province_id": 6,
+    "name_en": "Rukum West",
+    "name_np": "रुकुम पश्चिम"
+  },
+  {
+    "id": 69,
+    "province_id": 7,
+    "name_en": "Bajura",
+    "name_np": "बाजुरा"
+  },
+  {
+    "id": 70,
+    "province_id": 7,
+    "name_en": "Achham",
+    "name_np": "अछाम"
+  },
+  {
+    "id": 71,
+    "province_id": 7,
+    "name_en": "Bajhang",
+    "name_np": "बझाङ्ग"
+  },
+  {
+    "id": 72,
+    "province_id": 7,
+    "name_en": "Doti",
+    "name_np": "डोटी"
+  },
+  {
+    "id": 73,
+    "province_id": 7,
+    "name_en": "Kailali",
+    "name_np": "कैलाली"
+  },
+  {
+    "id": 74,
+    "province_id": 7,
+    "name_en": "Darchula",
+    "name_np": "दार्चुला"
+  },
+  {
+    "id": 75,
+    "province_id": 7,
+    "name_en": "Baitadi",
+    "name_np": "बैतडी"
+  },
+  {
+    "id": 76,
+    "province_id": 7,
+    "name_en": "Dadeldhura",
+    "name_np": "डडेलधुरा"
+  },
+  {
+    "id": 77,
+    "province_id": 7,
+    "name_en": "Kanchanpur",
+    "name_np": "कन्चनपुर"
+  }
+]
