@@ -1,0 +1,19 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/YOUR_CPANEL_USERNAME/public_html/
+    - /bin/cp -R admin $DEPLOYPATH
+    - /bin/cp -R assets $DEPLOYPATH
+    - /bin/cp -R includes $DEPLOYPATH
+    - /bin/cp -R uploads $DEPLOYPATH
+    - /bin/cp -R database $DEPLOYPATH
+    - /bin/cp index.php $DEPLOYPATH
+    - /bin/cp config.php $DEPLOYPATH
+    - /bin/cp dashboard.php $DEPLOYPATH
+    - /bin/cp case.php $DEPLOYPATH
+    - /bin/cp rescue.php $DEPLOYPATH
+    - /bin/cp update.php $DEPLOYPATH
+    - /bin/cp districts.json $DEPLOYPATH
+    - /bin/cp municipalities.json $DEPLOYPATH
+    - /bin/cp provinces.json $DEPLOYPATH
+    - /bin/cp wards.json $DEPLOYPATH
