@@ -1,7 +1,7 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home4/labhexac/public_html/
+    - export DEPLOYPATH=/home4/labhexac/public_html/rescue-nepal/
     - /bin/cp -R admin $DEPLOYPATH
     - /bin/cp -R assets $DEPLOYPATH
     - /bin/cp -R includes $DEPLOYPATH
